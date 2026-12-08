@@ -140,7 +140,7 @@ const production = series(
 // CI build (for GitHub Actions)
 const ciBuild = series(
     clearCache,
-    parallel(compileSass, optimizeImages)
+    compileSass
 );
 
 // Export tasks
